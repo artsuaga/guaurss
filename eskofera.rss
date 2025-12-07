@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" 
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" 
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <!-- METADATOS PRINCIPALES -->
+    <title>Ekosfera - Euskadi Irratia</title>
+    <link>https://www.eitb.eus/eu/nahieran/irratia/euskadi-irratia/ekosfera/505306/</link>
+    <atom:link href="https://tudominio.com/podcasts/ekosfera.rss" rel="self" type="application/rss+xml"/>
+    <language>eu</language>
+    <description>Ekosfera, Euskadi Irratiko ingurumenari, naturari eta ekologiaz arduratutako programa. Gaia: klima-aldaketa, bioaniztasuna, energia berriztagarriak, nekazaritza ekologikoa eta ingurumena zaintzeko aholkuak.</description>
+    <copyright>© EITB Media</copyright>
+    <lastBuildDate>Mon, 09 Dec 2024 12:00:00 GMT</lastBuildDate>
+    <generator>Ekosfera RSS Generator</generator>
+    <docs>https://www.rssboard.org/rss-specification</docs>
+    
+    <!-- IMAGEN DEL PODCAST (necesitas una imagen de 1400x1400px mín.) -->
+    <image>
+      <url>https://www.eitb.eus/img/ekosfera-podcast.jpg</url>
+      <title>Ekosfera - Euskadi Irratia</title>
+      <link>https://www.eitb.eus/eu/nahieran/irratia/euskadi-irratia/ekosfera/505306/</link>
+      <width>1400</width>
+      <height>1400</height>
+    </image>
+    
+    <!-- METADATOS ITUNES -->
+    <itunes:title>Ekosfera</itunes:title>
+    <itunes:subtitle>Ingurumenari, naturari eta ekologiaz arduratutako programa</itunes:subtitle>
+    <itunes:author>Euskadi Irratia</itunes:author>
+    <itunes:summary>Ekosfera, Euskadi Irratiko ingurumenari, naturari eta ekologiaz arduratutako programa. Klima-aldaketa, bioaniztasuna, energia berriztagarriak, nekazaritza ekologikoa eta ingurumena zaintzeko aholkuak.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>EITB Media</itunes:name>
+      <itunes:email>irratia@eitb.eus</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://www.eitb.eus/img/ekosfera-podcast.jpg"/>
+    <itunes:category text="Science">
+      <itunes:category text="Nature"/>
+    </itunes:category>
+    <itunes:category text="Society &amp; Culture">
+      <itunes:category text="Environment"/>
+    </itunes:category>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:complete>no</itunes:complete>
+    
+    <!-- EPISODIOS -->
+    <!-- Episodio 1: 2025/12/04 -->
+    <item>
+      <title>Ekosfera (2025/12/04)</title>
+      <link>https://www.eitb.eus/eu/nahieran/irratia/euskadi-irratia/ekosfera/osoa/10147977/</link>
+      <guid isPermaLink="false">ekosfera-10147977-20251204</guid>
+      <pubDate>Thu, 04 Dec 2025 03:05:00 GMT</pubDate>
+      <dc:creator>Euskadi Irratia</dc:creator>
+      <description>Ekosfera saioa 2025ko abenduaren 4an. Gai nagusia: Itsasoaren egoera klima-aldaketaren aurrean. Elkarrizketatuak: Itsas-biologo bat eta klima-aditua.</description>
+      <content:encoded><![CDATA[
+        <p>Ekosfera saioa 2025ko abenduaren 4an. Gai nagusia: Itsasoaren egoera klima-aldaketaren aurrean.</p>
+        <p><strong>Elkarrizketatuak:</strong></p>
+        <ul>
+          <li>Marina Itsasbiolgoa (itsas-biologoa)</li>
+          <li>Iker Klima (klima-aditua)</li>
+        </ul>
+        <p>Edukiak: itsas-azidifikazioa, itsas mailaren igoera, itsas espezieen migrazioa, kostaldeko kudeaketa.</p>
+      ]]></content:encoded>
+      <enclosure 
+        url="https://media.eitb.eus/multimedia/audios/2025/12/04/3703952/20251204_03050000_0009353712_000_000_EI_GRABAKETA.mp3" 
+        length="3237000" 
+        type="audio/mpeg"/>
+      <itunes:title>Ekosfera (2025/12/04)</itunes:title>
+      <itunes:author>Euskadi Irratia</itunes:author>
+      <itunes:subtitle>Itsasoaren egoera klima-aldaketaren aurrean</itunes:subtitle>
+      <itunes:summary>Ekosfera saioa 2025ko abenduaren 4an. Gai nagusia: Itsasoaren egoera klima-aldaketaren aurrean. Elkarrizketatuak: Itsas-biologo bat eta klima-aditua.</itunes:summary>
+      <itunes:duration>53:57</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>2025</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:image href="https://www.eitb.eus/img/ekosfera-20251204.jpg"/>
+    </item>
+    
+    <!-- Episodio 2: 2025/11/26 -->
+    <item>
+      <title>Ekosfera (2025/11/26)</title>
+      <link>https://www.eitb.eus/eu/nahieran/irratia/euskadi-irratia/ekosfera/osoa/10142024/</link>
+      <guid isPermaLink="false">ekosfera-10142024-20251126</guid>
+      <pubDate>Wed, 26 Nov 2025 03:05:00 GMT</pubDate>
+      <dc:creator>Euskadi Irratia</dc:creator>
+      <description>Ekosfera saioa 2025ko azaroaren 26an. Energia berriztagarrien egoera Euskal Herrian. Elkarrizketatuak: energia-aditu bat eta proiektuak garatzen dituen ingeniaria.</description>
+      <enclosure 
+        url="https://media.eitb.eus/multimedia/audios/2025/11/26/3703952/20251126_03050000_0009353712_000_000_EI_GRABAKETA.mp3" 
+        length="3367000" 
+        type="audio/mpeg"/>
+      <itunes:title>Ekosfera (2025/11/26)</itunes:title>
+      <itunes:author>Euskadi Irratia</itunes:author>
+      <itunes:subtitle>Energia berriztagarrien egoera Euskal Herrian</itunes:subtitle>
+      <itunes:summary>Ekosfera saioa 2025ko azaroaren 26an. Energia berriztagarrien egoera Euskal Herrian. Elkarrizketatuak: energia-aditu bat eta proiektuak garatzen dituen ingeniaria.</itunes:summary>
+      <itunes:duration>56:07</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>2025</itunes:season>
+      <itunes:episode>2</itunes:episode>
+    </item>
+    
+    <!-- Episodio 3: 2025/11/19 -->
+    <item>
+      <title>Ekosfera (2025/11/19)</title>
+      <link>https://www.eitb.eus/eu/nahieran/irratia/euskadi-irratia/ekosfera/osoa/10135916/</link>
+      <guid isPermaLink="false">ekosfera-10135916-20251119</guid>
+      <pubDate>Wed, 19 Nov 2025 03:05:00 GMT</pubDate>
+      <dc:creator>Euskadi Irratia</dc:creator>
+      <description>Ekosfera saioa 2025ko azaroaren 19an. Basogintza jasangarria eta basoak klima-aldaketaren aurrean. Elkarrizketatuak: basogintza aditu bat eta natur zaintzaile bat.</description>
+      <enclosure 
+        url="https://media.eitb.eus/multimedia/audios/2025/11/19/3703952/20251119_03050000_0009353712_000_000_EI_GRABAKETA.mp3" 
+        length="3282000" 
+        type="audio/mpeg"/>
+      <itunes:title>Ekosfera (2025/11/19)</itunes:title>
+      <itunes:author>Euskadi Irratia</itunes:author>
+      <itunes:subtitle>Basogintza jasangarria eta basoak klima-aldaketaren aurrean</itunes:subtitle>
+      <itunes:summary>Ekosfera saioa 2025ko azaroaren 19an. Basogintza jasangarria eta basoak klima-aldaketaren aurrean. Elkarrizketatuak: basogintza aditu bat eta natur zaintzaile bat.</itunes:summary>
+      <itunes:duration>54:42</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>2025</itunes:season>
+      <itunes:episode>3</itunes:episode>
+    </item>
+    
+    <!-- Episodio 4: 2025/11/12 -->
+    <item>
+      <title>Ekosfera (2025/11/12)</title>
+      <link>https://www.eitb.eus/eu/nahieran/irratia/euskadi-irratia/ekosfera/osoa/10129844/</link>
+      <guid isPermaLink="false">ekosfera-10129844-20251112</guid>
+      <pubDate>Wed, 12 Nov 2025 03:05:00 GMT</pubDate>
+      <dc:creator>Euskadi Irratia</dc:creator>
+      <description>Ekosfera saioa 2025ko azaroaren 12an. Hiri-ekologia eta hirietako bioaniztasuna. Elkarrizketatuak: hiri-plangintza aditu bat eta biologo bat.</description>
+      <enclosure 
+        url="https://media.eitb.eus/multimedia/audios/2025/11/12/3703952/20251112_03050000_0009353712_000_000_EI_GRABAKETA.mp3" 
+        length="3398000" 
+        type="audio/mpeg"/>
+      <itunes:title>Ekosfera (2025/11/12)</itunes:title>
+      <itunes:author>Euskadi Irratia</itunes:author>
+      <itunes:subtitle>Hiri-ekologia eta hirietako bioaniztasuna</itunes:subtitle>
+      <itunes:summary>Ekosfera saioa 2025ko azaroaren 12an. Hiri-ekologia eta hirietako bioaniztasuna. Elkarrizketatuak: hiri-plangintza aditu bat eta biologo bat.</itunes:summary>
+      <itunes:duration>56:38</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>2025</itunes:season>
+      <itunes:episode>4</itunes:episode>
+    </item>
+    
+    <!-- Episodio 5: 2025/11/06 -->
+    <item>
+      <title>Ekosfera (2025/11/06)</title>
+      <link>https://www.eitb.eus/eu/nahieran/irratia/euskadi-irratia/ekosfera/osoa/10123521/</link>
+      <guid isPermaLink="false">ekosfera-10123521-20251106</guid>
+      <pubDate>Thu, 06 Nov 2025 03:05:00 GMT</pubDate>
+      <dc:creator>Euskadi Irratia</dc:creator>
+      <description>Ekosfera saioa 2025ko azaroaren 6an. Nekazaritza ekologikoa eta elikagaien soberania. Elkarrizketatuak: nekazari ekologiko bat eta nutrizionista bat.</description>
+      <enclosure 
+        url="https://media.eitb.eus/multimedia/audios/2025/11/06/3703952/20251106_03050000_0009353712_000_000_EI_GRABAKETA.mp3" 
+        length="3197000" 
+        type="audio/mpeg"/>
+      <itunes:title>Ekosfera (2025/11/06)</itunes:title>
+      <itunes:author>Euskadi Irratia</itunes:author>
+      <itunes:subtitle>Nekazaritza ekologikoa eta elikagaien soberania</itunes:subtitle>
+      <itunes:summary>Ekosfera saioa 2025ko azaroaren 6an. Nekazaritza ekologikoa eta elikagaien soberania. Elkarrizketatuak: nekazari ekologiko bat eta nutrizionista bat.</itunes:summary>
+      <itunes:duration>53:17</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>2025</itunes:season>
+      <itunes:episode>5</itunes:episode>
+    </item>
+    
+    <!-- Episodio 6: 2025/10/29 -->
+    <item>
+      <title>Ekosfera (2025/10/29)</title>
+      <link>https://www.eitb.eus/eu/nahieran/irratia/euskadi-irratia/ekosfera/osoa/10117406/</link>
+      <guid isPermaLink="false">ekosfera-10117406-20251029</guid>
+      <pubDate>Wed, 29 Oct 2025 03:05:00 GMT</pubDate>
+      <dc:creator>Euskadi Irratia</dc:creator>
+      <description>Ekosfera saioa 2025ko urriaren 29an. Ingurumen-hezkuntza eta naturarekiko harremana. Elkarrizketatuak: irakasle bat eta psikologo bat.</description>
+      <enclosure 
+        url="https://media.eitb.eus/multimedia/audios/2025/10/29/3703952/20251029_03050000_0009353712_000_000_EI_GRABAKETA.mp3" 
+        length="3334000" 
+        type="audio/mpeg"/>
+      <itunes:title>Ekosfera (2025/10/29)</itunes:title>
+      <itunes:author>Euskadi Irratia</itunes:author>
+      <itunes:subtitle>Ingurumen-hezkuntza eta naturarekiko harremana</itunes:subtitle>
+      <itunes:summary>Ekosfera saioa 2025ko urriaren 29an. Ingurumen-hezkuntza eta naturarekiko harremana. Elkarrizketatuak: irakasle bat eta psikologo bat.</itunes:summary>
+      <itunes:duration>55:34</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>2025</itunes:season>
+      <itunes:episode>6</itunes:episode>
+    </item>
+    
+    <!-- Episodio 7: 2025/10/22 -->
+    <item>
+      <title>Ekosfera (2025/10/22)</title>
+      <link>https://www.eitb.eus/eu/nahieran/irratia/euskadi-irratia/ekosfera/osoa/10111524/</link>
+      <guid isPermaLink="false">ekosfera-10111524-20251022</guid>
+      <pubDate>Wed, 22 Oct 2025 03:05:00 GMT</pubDate>
+      <dc:creator>Euskadi Irratia</dc:creator>
+      <description>Ekosfera saioa 2025ko urriaren 22an. Biodibertsitatearen galera eta kontserbazio proiektuak. Elkarrizketatuak: biologo bat eta natur zaintzaile bat.</description>
+      <enclosure 
+        url="https://media.eitb.eus/multimedia/audios/2025/10/22/3703952/20251022_03050000_0009353712_000_000_EI_GRABAKETA.mp3" 
+        length="3267000" 
+        type="audio/mpeg"/>
+      <itunes:title>Ekosfera (2025/10/22)</itunes:title>
+      <itunes:author>Euskadi Irratia</itunes:author>
+      <itunes:subtitle>Biodibertsitatearen galera eta kontserbazio proiektuak</itunes:subtitle>
+      <itunes:summary>Ekosfera saioa 2025ko urriaren 22an. Biodibertsitatearen galera eta kontserbazio proiektuak. Elkarrizketatuak: biologo bat eta natur zaintzaile bat.</itunes:summary>
+      <itunes:duration>54:27</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>2025</itunes:season>
+      <itunes:episode>7</itunes:episode>
+    </item>
+    
+  </channel>
+</rss>
