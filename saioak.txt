@@ -1,0 +1,3 @@
+# Lerro bakoitzean GUAUko saio baten slug-a edo helbidea.
+# Adibidez: https://guau.eus/s/ekosfera  ->  ekosfera
+ekosfera
